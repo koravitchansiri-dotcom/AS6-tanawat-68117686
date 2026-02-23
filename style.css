@@ -1,0 +1,90 @@
+body{
+    margin:0;
+    font-family: Arial;
+    background:#111;
+    color:rgb(255, 255, 255);
+}
+
+/* navbar */
+
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:15px 40px;
+    background:rgba(0,0,0,0.8);
+}
+
+/* logo */
+
+.logo{
+    position:absolute;
+    left:40px;
+    color:red;
+}
+
+/* menu */
+
+.menu a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+}
+
+/* banner */
+
+.banner{
+    height:70vh;
+    background-image:url("https://spoilertown.com/wp-content/uploads/2024/06/interstellar-2014.webp");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding-left:60px;
+}
+
+.banner-content h1{
+    font-size:50px;
+}
+
+.banner button{
+    padding:10px 20px;
+    margin-right:10px;
+    border:none;
+    cursor:pointer;
+}
+
+.info{
+    background:gray;
+    color:white;
+}
+
+/* movie row */
+
+.row-title{
+    margin-left:40px;
+}
+
+.row{
+    display:flex;
+    overflow-x:auto;
+    padding:20px 40px;
+}
+
+.movie{
+    margin-right:15px;
+    transition:0.3s;
+}
+
+.movie img{
+    width:250px;
+    border-radius:5px;
+}
+
+.movie:hover{
+    transform:scale(1.2);
+}
+
